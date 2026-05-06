@@ -16,7 +16,7 @@ body{
 }
 header{
     padding: 200px 0;
-    background-image: url(img/images_LE_upscale_prime.jpg);
+    background-image: url(images_LE_upscale_prime.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     position: relative;
@@ -67,24 +67,24 @@ header .cover{
     grid-template-rows: 450px 450px 450px;
 }
 .item:nth-child(1){
-    background-image: url(img/images_LE_upscale_prime1.jpg);
+    background-image: url(images_LE_upscale_prime1.jpg);
 }
 .item:nth-child(2){
-    background-image: url(img/kopchenye-myasnye-delikatesy_LE_upscale_prime.jpg);
+    background-image: url(kopchenye-myasnye-delikatesy_LE_upscale_prime.jpg);
     grid-column: 2/4;
 }
 .item:nth-child(3){
-    background-image: url(img/shk_1_LE_upscale_prime.jpg);
+    background-image: url(shk_1_LE_upscale_prime.jpg);
     grid-column: 1/3;
 }
 .item:nth-child(4){
-    background-image: url(img/b50d_0_LE_upscale_prime.jpg);
+    background-image: url(b50d_0_LE_upscale_prime.jpg);
 }
 .item:nth-child(5){
-    background-image: url(img/images_LE_upscale_prime2.jpg);
+    background-image: url(images_LE_upscale_prime2.jpg);
 }
 .item:nth-child(6){
-    background-image: url(img/images_LE_upscale_prime3.jpg);
+    background-image: url(images_LE_upscale_prime3.jpg);
     grid-column: 2/4;
 }
 .photo .item{
